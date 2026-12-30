@@ -1,0 +1,7 @@
+# Backup / export files (game data – do not publish)
+*.json
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/

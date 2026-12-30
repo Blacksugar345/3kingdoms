@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 3 Kingdoms – City Ledger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🏰</span>
+      <input id="projectName" class="project-name" aria-label="ชื่อโปรเจ็ค" spellcheck="false">
+      <span class="turn-badge">ตาที่ <b id="turnNo">1</b></span>
+    </div>
+    <button id="nextTurnBtn" class="btn primary big" type="button">⏭ ตาต่อไป</button>
+  </header>
+
+  <nav id="cityTabs" class="city-tabs" aria-label="เลือกเมือง"></nav>
+
+  <main id="cityView" class="city-frame"></main>
+
+  <dialog id="modal"></dialog>
+  <div id="toasts" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
